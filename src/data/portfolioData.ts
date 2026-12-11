@@ -56,7 +56,7 @@ export const PROFILE = {
   githubDisplay: 'github.com/dakshayinis262',
   linkedinUrl: 'https://www.linkedin.com/in/dakshayini-s-495a82415',
   linkedinDisplay: 'www.linkedin.com/in/dakshayini-s-495a82415',
-  heroImage: '/src/assets/images/hero_ai_workspace_1796305860163.jpg',
+  heroImage: '/src/assets/images/profile_photo.jpg',
 };
 
 export const HERO_METRICS = [

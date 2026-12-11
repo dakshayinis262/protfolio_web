@@ -85,7 +85,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
               {!imageError ? (
                 <img
                   src={PROFILE.heroImage}
-                  alt="Minimalist dark developer workstation with analytical waveforms"
+                  alt="Portrait of Dakshayini S"
                   referrerPolicy="no-referrer"
                   onError={() => setImageError(true)}
                   className="h-full w-full object-cover"
