@@ -116,14 +116,38 @@ export default function Projects() {
                 </ul>
 
                 <div className="mt-auto pt-6">
-                  <button
-                    type="button"
-                    onClick={() => setSelectedProject(project)}
-                    className="inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-sky-400 transition-colors hover:text-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-sm whitespace-nowrap shrink-0"
-                  >
-                    <span>Explore Project Overview</span>
-                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                  </button>
+                  <div className="flex flex-wrap gap-x-4 gap-y-2">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedProject(project)}
+                      className="inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-sky-400 transition-colors hover:text-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-sm whitespace-nowrap shrink-0"
+                    >
+                      <span>Explore Project Overview</span>
+                      <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                    </button>
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-slate-300 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-sm"
+                      >
+                        Live Site
+                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-slate-300 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-sm"
+                      >
+                        GitHub
+                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             </article>
@@ -201,7 +225,29 @@ export default function Projects() {
               </ul>
             </div>
 
-            <div className="mt-8 flex justify-end border-t border-slate-800 pt-5">
+            <div className="mt-8 flex flex-wrap justify-end gap-3 border-t border-slate-800 pt-5">
+              {selectedProject.liveUrl && (
+                <a
+                  href={selectedProject.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-slate-700 px-5 py-2 text-sm font-medium text-slate-100 transition-colors hover:border-sky-400 hover:text-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                >
+                  Live Site
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+              )}
+              {selectedProject.githubUrl && (
+                <a
+                  href={selectedProject.githubUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-slate-700 px-5 py-2 text-sm font-medium text-slate-100 transition-colors hover:border-sky-400 hover:text-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                >
+                  GitHub
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+              )}
               <button
                 type="button"
                 onClick={() => setSelectedProject(null)}

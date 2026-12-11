@@ -26,6 +26,8 @@ export interface ProjectItem {
   imageAlt: string;
   summary: string;
   highlights: string[];
+  githubUrl?: string;
+  liveUrl?: string;
 }
 
 export interface CertificationItem {
@@ -60,7 +62,7 @@ export const PROFILE = {
 export const HERO_METRICS = [
   { value: '9.6 / 10', label: 'B.Tech First-Year CGPA' },
   { value: '96%', label: 'Class XII (PUC) Score' },
-  { value: '5', label: 'Completed Projects' },
+  { value: '6', label: 'Completed Projects' },
   { value: 'NCC', label: 'Active Cadet Participation' },
 ];
 
@@ -116,6 +118,23 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'library-hub',
+    title: 'Library Hub – BOOKVERSE Smart Campus Library Platform',
+    shortTitle: 'Library Hub',
+    category: 'Web & Python',
+    tags: ['HTML', 'CSS', 'JavaScript', 'LocalStorage'],
+    image: '/src/assets/images/project_library_hub.jpg',
+    imageAlt: 'BOOKVERSE campus library platform homepage',
+    summary:
+      'Built a responsive campus library platform for book discovery, personalized recommendations, reading progress, community interaction, and library catalog administration.',
+    highlights: [
+      'Implemented search and filtering, AI-style matchmaker recommendations, syllabus matching, career-based suggestions, reading journeys, challenges, and a personal reading shelf.',
+      'Added responsive themes, browser-based profile and catalog management with LocalStorage, and a demo administrator dashboard for library records and analytics.',
+    ],
+    githubUrl: 'https://github.com/dakshayinis262/library_hub',
+    liveUrl: 'https://libraryhub-six-beta.vercel.app/',
+  },
   {
     id: 'skilltrack',
     title: 'SkillTrack – AI-Assisted Skilling and Employment Outcomes Platform',
@@ -235,8 +254,8 @@ export const ACHIEVEMENTS: AchievementItem[] = [
   },
   {
     id: 'projects-count',
-    metric: '5 Projects',
-    title: 'Completed 5 academic and personal projects',
-    detail: 'Spanning AI analytics concepts, Flask web apps, Python utilities, and automation',
+    metric: '6 Projects',
+    title: 'Completed 6 academic and personal projects',
+    detail: 'Spanning AI analytics concepts, Flask web apps, Python utilities, campus platforms, and automation',
   },
 ];
